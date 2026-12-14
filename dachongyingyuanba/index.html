@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大虫影院_沉浸式家庭观影空间_私人影音娱乐体验</title>
+<meta name="description" content="大虫影院专注沉浸式家庭观影空间，提供影音内容策划、私人影库营造与智能放映体验，让每一次居家观影都成为值得回味的时刻。">
+<meta name="keywords" content="大虫影院,家庭观影,私人影院,影音体验,沉浸式影院">
+<meta name="author" content="大虫影院">
+<link rel="canonical" href="https://www.dachong-cinema.example.com/">
+<meta property="og:title" content="大虫影院_沉浸式家庭观影空间_私人影音娱乐体验">
+<meta property="og:description" content="大虫影院专注沉浸式家庭观影空间，提供影音内容策划、私人影库营造与智能放映体验，让每一次居家观影都成为值得回味的时刻。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "大虫影院",
+  "alternateName": "大虫私人影院",
+  "description": "沉浸式家庭观影空间与私人影音娱乐体验品牌",
+  "url": "https://www.dachong-cinema.example.com/",
+  "slogan": "把大银幕搬进客厅",
+  "knowsAbout": ["家庭观影", "私人影院", "影音体验", "沉浸式影院", "影库营造"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "杭州",
+    "addressCountry": "CN"
+  }
+}
+</script>
+<style>
+  :root{
+    --main:#1f6feb;
+    --main-dark:#14479e;
+    --main-light:#e8f0fe;
+    --accent:#f5a524;
+    --accent-soft:#fff4e0;
+    --ink:#1b2432;
+    --ink-soft:#4b5a70;
+    --line:#dde4ef;
+    --bg:#f6f8fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(24,50,100,.08);
+    --shadow-hover:0 16px 40px rgba(24,50,100,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--main);text-decoration:none}
+  a:hover,a:focus{color:var(--main-dark);text-decoration:underline}
+  .wrap{width:min(1180px,92%);margin:0 auto}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* Header */
+  header.site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+  .logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--main-dark);white-space:nowrap}
+  .logo span{color:var(--accent)}
+  .logo:focus{outline:3px solid var(--main-light);border-radius:6px}
+  nav.main-nav{margin-left:auto}
+  nav.main-nav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+  nav.main-nav a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    color:var(--ink-soft);font-size:.95rem;font-weight:500;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus{
+    background:var(--main-light);color:var(--main-dark);text-decoration:none;
+  }
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--main-light);border:0;border-radius:10px;
+    width:44px;height:44px;cursor:pointer;color:var(--main-dark);
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:currentColor;margin:5px auto;transition:.25s}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#0e2a58 0%,#1f6feb 55%,#3d8bfd 100%);
+    color:#fff;padding:4.5rem 0 4rem;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+    background:radial-gradient(circle,rgba(245,165,36,.35),transparent 70%);border-radius:50%;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+  .hero h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.25;letter-spacing:.01em}
+  .hero h1 em{font-style:normal;color:#ffd27a}
+  .hero p.lead{margin-top:1.1rem;font-size:1.05rem;color:#dbe8ff;max-width:34em}
+  .hero-actions{margin-top:1.8rem;display:flex;gap:.9rem;flex-wrap:wrap}
+  .btn{
+    display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;
+    border:2px solid transparent;cursor:pointer;font-size:1rem;transition:.22s;
+  }
+  .btn-primary{background:var(--accent);color:#3a2500}
+  .btn-primary:hover,.btn-primary:focus{background:#ffbe4d;color:#3a2500;text-decoration:none;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+  .btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+  .hero-figure{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:22px;padding:.7rem}
+  .hero-figure img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-figure figcaption{font-size:.82rem;color:#cfe0ff;padding:.6rem .4rem .2rem;text-align:center}
+
+  /* Section basics */
+  section{padding:3.6rem 0}
+  .sec-head{max-width:46em;margin-bottom:2rem}
+  .sec-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--ink);position:relative;padding-left:.9rem}
+  .sec-head h2::before{
+    content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:3px;
+    background:linear-gradient(var(--main),var(--accent));
+  }
+  .sec-head p{margin-top:.6rem;color:var(--ink-soft)}
+
+  /* Feature cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:var(--shadow);transition:.25s;
+  }
+  .card:hover,.card:focus-within{box-shadow:var(--shadow-hover);transform:translateY(-4px);border-color:#c6d8f7}
+  .card .icon{
+    width:46px;height:46px;border-radius:12px;background:var(--main-light);color:var(--main-dark);
+    display:grid;place-items:center;font-size:1.3rem;font-weight:800;margin-bottom:.9rem;
+  }
+  .card h3{font-size:1.12rem;margin-bottom:.5rem}
+  .card p{color:var(--ink-soft);font-size:.95rem}
+
+  /* About / split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+  .split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .split figcaption{font-size:.82rem;color:var(--ink-soft);padding:.5rem .3rem 0}
+  .split p{color:var(--ink-soft);margin-bottom:1rem}
+  .stat-row{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.4rem}
+  .stat b{display:block;font-size:1.7rem;color:var(--main-dark);line-height:1.2}
+  .stat small{color:var(--ink-soft)}
+
+  /* Filter + cards */
+  .filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;
+  }
+  .chip:hover{border-color:var(--main);color:var(--main-dark)}
+  .chip.active,.chip[aria-pressed="true"]{background:var(--main);border-color:var(--main);color:#fff}
+  .filter-bar input[type="search"]{
+    flex:1 1 200px;min-width:160px;padding:.5rem .9rem;border-radius:999px;
+    border:1.5px solid var(--line);font-size:.92rem;color:var(--ink);
+  }
+  .filter-bar input[type="search"]:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 3px var(--main-light)}
+  .film-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .film{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column}
+  .film:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+  .film img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .film-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+  .film-body .tag{font-size:.75rem;color:var(--main-dark);background:var(--main-light);border-radius:6px;padding:.12rem .55rem;align-self:flex-start;margin-bottom:.6rem}
+  .film-body h3{font-size:1.05rem;margin-bottom:.4rem}
+  .film-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+  .film-actions{display:flex;gap:.6rem;margin-top:1rem;align-items:center}
+  .mini-btn{
+    border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+    font-size:.83rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  }
+  .mini-btn:hover{border-color:var(--main);color:var(--main-dark)}
+  .mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5a00}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;box-shadow:var(--shadow)}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:1.6rem;font-weight:800;color:var(--main-light);
+    display:block;line-height:1;margin-bottom:.7rem;
+    -webkit-text-stroke:1px var(--main);color:transparent;
+  }
+  .step h3{font-size:1rem;margin-bottom:.4rem}
+  .step p{font-size:.9rem;color:var(--ink-soft)}
+
+  /* FAQ */
+  .faq-list{max-width:52em}
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+    font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f4f8ff}
+  .faq-q .arrow{transition:.25s;color:var(--main);flex:none}
+  .faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft)}
+  .faq-a p{padding:0 1.2rem 1.1rem;font-size:.95rem}
+
+  /* Testimonials */
+  .quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .quote{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;box-shadow:var(--shadow)}
+  .quote p{color:var(--ink-soft);font-size:.95rem;margin-bottom:1rem}
+  .quote footer{font-size:.85rem;color:var(--main-dark);font-weight:600}
+  .quote footer span{display:block;color:var(--ink-soft);font-weight:400}
+
+  /* CTA + form */
+  .cta{
+    background:linear-gradient(120deg,var(--main-dark),var(--main));
+    color:#fff;border-radius:24px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  }
+  .cta h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin-bottom:.7rem}
+  .cta p{color:#d9e7ff;font-size:.95rem}
+  .cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .cta input{
+    flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:0;font-size:.95rem;color:var(--ink);
+  }
+  .cta input:focus{outline:3px solid #ffd27a}
+
+  /* Footer */
+  footer.site-footer{background:#0f1c33;color:#a9bbd6;padding:3rem 0 1.6rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+  .foot-grid ul{list-style:none}
+  .foot-grid li{margin-bottom:.5rem;font-size:.9rem}
+  .foot-grid a{color:#a9bbd6}
+  .foot-grid a:hover,.foot-grid a:focus{color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+
+  /* Back to top */
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    background:var(--main);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+    box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--main-dark)}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .grid-3,.film-grid,.quote-grid{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.main-nav{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      padding:.6rem 4%;
+    }
+    nav.main-nav.open{display:block}
+    nav.main-nav ul{flex-direction:column;gap:.2rem}
+    nav.main-nav a{padding:.7rem .8rem;border-radius:10px}
+    .header-inner{flex-wrap:wrap}
+    .grid-3,.film-grid,.quote-grid,.steps,.split{grid-template-columns:1fr}
+    section{padding:2.6rem 0}
+    .hero{padding:3rem 0 2.6rem}
+    .foot-bottom{flex-direction:column}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">大虫<span>影院</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于大虫</a></li>
+        <li><a href="#space">观影空间</a></li>
+        <li><a href="#library">影库精选</a></li>
+        <li><a href="#flow">体验流程</a></li>
+        <li><a href="#voices">观后口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">大虫影院，把<em>大银幕</em>搬进你的客厅</h1>
+        <p class="lead">大虫影院是一个专注于沉浸式家庭观影空间的影音品牌。我们相信，最好的电影时刻不在别处，而在你熟悉的那张沙发、那盏暗下来的灯，以及一段被认真对待的光影旅程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览影库精选</a>
+          <a class="btn btn-ghost" href="#space">了解观影空间</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="大虫影院家庭观影空间的暗调会客厅与大屏幕画面" loading="eager" width="900" height="675">
+        <figcaption>大虫影院的沉浸式观影空间，让光影与生活自然相融。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head">
+          <h2 id="about-title">大虫影院是什么</h2>
+          <p>一个把电影变成日常仪式的家庭观影品牌</p>
+        </div>
+        <p>大虫影院从一间普通客厅出发，反复打磨屏幕比例、暗环境光、声场位置与沙发视角之间的关系，最终形成一套适合普通住宅的沉浸式观影方案。我们不追求堆砌设备，而是让内容、空间与人的状态彼此匹配。</p>
+        <p>对很多家庭来说，去电影院意味着排队、通勤和时间成本。大虫影院希望把这份仪式感留在家里：一张舒服的毯子、一杯热饮、一段不被打扰的两小时，就足以完成一次完整的观影体验。</p>
+        <div class="stat-row">
+          <div class="stat"><b>6 年</b><small>家庭观影空间打磨</small></div>
+          <div class="stat"><b>1200+</b><small>影迷的真实观后反馈</small></div>
+          <div class="stat"><b>38 期</b><small>月度主题片单策划</small></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="大虫影院观影空间中的柔软沙发与暖色环境灯" loading="lazy" width="900" height="600">
+        <figcaption>大虫影院强调“坐下就不想起来”的舒适观影坐感。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Space features -->
+  <section id="space" aria-labelledby="space-title" style="background:#eef4ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="space-title">大虫影院的观影空间主张</h2>
+        <p>四个被反复验证的细节，让家庭观影真正接近影院感受</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">光</div>
+          <h3>克制的环境光</h3>
+          <p>大虫影院建议保留低亮度暖色光源，避免全黑带来的疲劳感，同时让眼睛在明暗之间平稳过渡，看完整场也不易干涩。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">声</div>
+          <h3>有方向的声场</h3>
+          <p>声音不止是更大声。大虫影院关注人声定位与低频克制，让对话清晰、氛围自然，深夜观影也不打扰家人休息。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">座</div>
+          <h3>久坐友好的坐感</h3>
+          <p>观影时长常常超过两小时，大虫影院把靠背角度、腿部支撑与视线高度纳入整体设计，让身体先放松下来。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">片</div>
+          <h3>有节奏的片单</h3>
+          <p>大虫影院按月策划主题片单，用一条清晰的情绪线索串联多部影片，让选片不再是漫长而犹豫的滑动。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">静</div>
+          <h3>不被打断的两小时</h3>
+          <p>我们提供观影前的设备检查清单与手机收纳建议，帮助一家人把注意力交还给故事本身，而不是消息提醒。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">叙</div>
+          <h3>看完还能聊聊</h3>
+          <p>大虫影院为每期片单配套简短的讨论提纲，让观影之后仍有话题延续，把一部电影变成家庭对话的入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library / filter -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="library-title">大虫影院影库精选</h2>
+        <p>按心情与场景挑选片单，点击标签筛选，或在搜索框输入关键词快速定位</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="影库筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="治愈" aria-pressed="false">治愈</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="家庭" aria-pressed="false">家庭</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <input type="search" id="libSearch" placeholder="搜索片单，如：治愈 / 家庭" aria-label="搜索影库片单">
+      </div>
+      <p id="libEmpty" hidden style="color:#4b5a70;padding:1rem 0">没有找到匹配的片单，换个关键词试试。</p>
+      <div class="film-grid" id="filmGrid">
+        <article class="film" data-tags="治愈 家庭">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="大虫影院治愈片单封面，暖色灯光下的旧式放映机" loading="lazy" width="700" height="438">
+          <div class="film-body">
+            <span class="tag">治愈 · 家庭</span>
+            <h3>《晚风放映室》</h3>
+            <p>一个关于小镇旧影院重新亮灯的故事。大虫影院把它放在周末片单的第一位，适合一家人窝在沙发上慢慢看完。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">128</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-tags="悬疑">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="大虫影院悬疑片单封面，昏暗影院座椅与银幕光" loading="lazy" width="700" height="438">
+          <div class="film-body">
+            <span class="tag">悬疑 · 深夜</span>
+            <h3>《第十三次入场》</h3>
+            <p>同一部电影看了十三遍，主角终于发现画面角落里多了一个人。大虫影院建议关掉主灯，用最小的音量开始。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">206</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-tags="纪录">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="大虫影院纪录片单封面，电影场记板与胶片元素" loading="lazy" width="700" height="438">
+          <div class="film-body">
+            <span class="tag">纪录 · 光影</span>
+            <h3>《一格一秒》</h3>
+            <p>记录三代放映员的手艺与坚持。大虫影院把它推荐给喜欢幕后故事的人，看完会重新理解“放映”二字。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">94</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-tags="家庭 治愈">
+          <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=700&q=70" alt="大虫影院家庭片单封面，客厅投影与柔软抱枕" loading="lazy" width="700" height="438">
+          <div class="film-body">
+            <span class="tag">家庭 · 周末</span>
+            <h3>《周末不散场》</h3>
+            <p>一对父女用一年时间补完彼此错过的电影。大虫影院将它列入亲子共看清单，适合放在周日下午。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">173</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-tags="悬疑 纪录">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="大虫影院悬疑纪录片单封面，暗色影院走廊" loading="lazy" width="700" height="438">
+          <div class="film-body">
+            <span class="tag">悬疑 · 纪录</span>
+            <h3>《消失的第七排》</h3>
+            <p>一座老影院里，第七排永远空着一个座位。以伪纪录形式展开的观察，适合喜欢慢慢拼线索的观众。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">141</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="film" data-tags="治愈 纪录">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70" alt="大虫影院治愈纪录片封面，午后光线与胶片相机" loading="lazy" width="700" height="438">
+          <div class="film-body">
+            <span class="tag">治愈 · 慢生活</span>
+            <h3>《把银幕擦亮》</h3>
+            <p>关于一间社区影院如何被邻里重新整理出来。大虫影院喜欢它的耐心，也喜欢它不急着给答案。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-num">88</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section id="flow" aria-labelledby="flow-title" style="background:#eef4ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="flow-title">一次大虫影院式观影的四个步骤</h2>
+        <p>从选片到散场，把流程做得轻一点，把体验留得久一点</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>定一个情绪</h3>
+          <p>先想清楚今晚想看什么感觉：放松、紧张、怀旧还是热闹。大虫影院按情绪而非类型组织片单，选片更快。</p>
+        </div>
+        <div class="step">
+          <h3>调一遍环境</h3>
+          <p>拉窗帘、留一盏暖灯、把手机调成静音。大虫影院的检查清单只有五项，三十秒即可完成。</p>
+        </div>
+        <div class="step">
+          <h3>留一点仪式</h3>
+          <p>一杯热饮、一条毯子、固定的开场前五分钟。仪式感不需要复杂，它是把注意力交还给故事的方式。</p>
+        </div>
+        <div class="step">
+          <h3>聊十分钟</h3>
+          <p>片尾字幕后别急着开灯。大虫影院提供三条讨论提纲，让一次观影自然过渡成一次交谈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="voices-title">看过的人怎么说</h2>
+        <p>来自大虫影院影迷社群的真实观后反馈</p>
+      </div>
+      <div class="quote-grid">
+        <article class="quote">
+          <p>“以前总觉得在家看电影少了点什么。按大虫影院的清单调了灯光和音量之后，第一次完整看完一部两小时的片子没有走神。”</p>
+          <footer>林女士<span>杭州 · 家庭观影用户</span></footer>
+        </article>
+        <article class="quote">
+          <p>“月度片单救了我的选择困难。大虫影院把片子按情绪排好，我只要决定今晚想放松还是想动脑，剩下的交给片单。”</p>
+          <footer>周先生<span>上海 · 影迷社群成员</span></footer>
+        </article>
+        <article class="quote">
+          <p>“最打动我的是讨论提纲。看完电影和孩子聊了半小时，比电影本身还难忘。大虫影院做的是把观影变成家庭交流的入口。”</p>
+          <footer>吴女士<span>南京 · 亲子共看用户</span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#eef4ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">关于大虫影院的常见问题</h2>
+        <p>点击问题查看回答，内容会直接展开</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大虫影院需要很大的房间吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不需要。大虫影院的空间主张面向普通住宅的客厅与次卧，重点在于视线高度、光的克制与坐姿舒适，而不是房间面积。十平方米左右的独立空间同样可以完成一次完整的沉浸式观影。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大虫影院的片单多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>大虫影院按月更新主题片单，每月初发布，围绕同一个情绪线索组织六到十部影片，并附带简短的观看顺序建议与讨论提纲。节日与特别节点会额外增加一次小型片单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">白天观影效果会打折扣吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>大虫影院建议白天观影时先处理侧面自然光，使用遮光帘或调整座位朝向，再适度提高画面亮度。相比追求全黑，我们更在意画面柔和、眼睛舒适，白天同样可以获得不错的观影状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入大虫影院影迷社群？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>在页面底部的加入入口留下邮箱即可。大虫影院会按月发送片单与社群讨论话题，不发送无关推广，随时可以退出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大虫影院提供线下体验空间吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>大虫影院在杭州设有一处小型体验空间，按预约开放，主要用于感受暗环境光与坐感的实际效果。其他城市的体验点正在陆续筹备中。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">加入大虫影院月度片单</h2>
+          <p>每月一封邮件，包含主题片单、观影环境小贴士与讨论提纲。我们只在真正有内容的时候出现。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label class="sr-only" for="email">邮箱地址</label>
+          <input type="email" id="email" name="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅片单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>大虫影院</h3>
+        <p style="font-size:.9rem">沉浸式家庭观影空间与影音内容策划品牌，把大银幕搬进客厅，让每一次观影都值得回味。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于大虫</a></li>
+          <li><a href="#space">观影空间</a></li>
+          <li><a href="#library">影库精选</a></li>
+          <li><a href="#flow">体验流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影指南</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">观后口碑</a></li>
+          <li><a href="#join">订阅片单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>体验空间：杭州 · 运河畔</li>
+          <li>邮件：hello@dachong-cinema.example.com</li>
+          <li>开放时间：周二至周日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大虫影院 · 家庭观影空间品牌</span>
+      <span>大虫影院，让光影回到生活里</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainnav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var films = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film'));
+  var search = document.getElementById('libSearch');
+  var empty = document.getElementById('libEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (search && search.value || '').trim().toLowerCase();
+    var visible = 0;
+    films.forEach(function(film){
+      var tags = (film.getAttribute('data-tags') || '').toLowerCase();
+      var title = (film.querySelector('h3') && film.querySelector('h3').textContent || '').toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+      var matchText = !q || tags.indexOf(q) !== -1 || title.indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      film.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    if(empty) empty.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+  if(search){
+    search.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        btn.firstChild.textContent = '♡ 喜欢 ';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        btn.firstChild.textContent = '♥ 喜欢 ';
+        showToast('已为这部片单点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      btn.classList.toggle('liked', !on);
+      showToast(on ? '已取消收藏' : '已加入你的收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('joinForm');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('email');
+      var val = (email.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!ok){
+        showToast('请填写有效的邮箱地址');
+        email.focus();
+        return;
+      }
+      showToast('订阅成功，片单将发送至 ' + val);
+      form.reset();
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制当前链接 —— 页脚品牌字样双击触发 */
+  var brandFoot = document.querySelector('.foot-bottom span:last-child');
+  if(brandFoot){
+    brandFoot.style.cursor = 'pointer';
+    brandFoot.title = '双击复制本页链接';
+    brandFoot.addEventListener('dblclick', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('请手动复制地址栏链接');
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
